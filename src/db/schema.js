@@ -24,6 +24,7 @@ const matches = pgTable("matches", {
   startTime: timestamp("start_time", { withTimezone: true }).notNull(),
   endTime: timestamp("end_time", { withTimezone: true }),
   homeScore: integer("home_score").notNull().default(0),
+  awayScore:integer("home_score").notNull().default(0),
   createdAt: timestamp("created_at", { withTimezone: true })
     .notNull()
     .defaultNow(),
